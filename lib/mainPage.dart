@@ -3,6 +3,7 @@ import 'cart.dart';
 import 'dashboad.dart';
 import 'wishlist.dart';
 import 'settings.dart';
+import 'history.dart';
 
 class MainPage extends StatefulWidget {
   const MainPage({super.key});
@@ -19,6 +20,7 @@ class _MainPageState extends State<MainPage> {
     const CartPage(),
     const WishlistPage(),
     const SettingsPage(),
+    const History(),
   ];
 
   @override
@@ -50,6 +52,10 @@ class _MainPageState extends State<MainPage> {
           BottomNavigationBarItem(
             icon: Icon(Icons.settings),
             label: "Settings",
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.history),
+            label: "History",
           ),
         ],
       ),
